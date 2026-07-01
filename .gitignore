@@ -1,0 +1,31 @@
+# Vivado build outputs
+*.jou
+*.log
+*.str
+*.pb
+*.dcp
+*.bit
+*.bin
+*.mcs
+*.prm
+*.ltx
+
+# Vivado project directories
+.Xil/
+.cache/
+.hw/
+.ip_user_files/
+.runs/
+.sim/
+.srcs/utils_1/
+*/xsim.dir/
+
+# Vivado generated files
+*.xpr.bak
+webtalk*.xml
+webtalk*.jou
+usage_statistics_webtalk*
+
+# OS
+.DS_Store
+Thumbs.db
